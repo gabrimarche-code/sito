@@ -1,0 +1,75 @@
+{
+  "data": "2026-11-25",
+  "notizie": [
+    {
+      "titolo": "I modelli GPT-6 dimostrano capacità intrinseche di progettazione di proteine",
+      "fonte": "OpenAI Blog",
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "data": "24/11/2026",
+      "riassunto": "OpenAI ha annunciato che i suoi nuovi modelli GPT-6 non sono solo bravi a capire il linguaggio, ma possono anche progettare proteine. Questo è un enorme passo avanti nel campo della biologia sintetica e della medicina, permettendo all'AI di creare nuove molecole con funzionalità specifiche, aprendo la porta a scoperte incredibili."
+    },
+    {
+      "titolo": "GLM-5.4: Un LLM da 750 miliardi di parametri con una tecnica innovativa (Loop Transformer)",
+      "fonte": "YouTube @simone_rizzo98",
+      "link": "https://www.youtube.com/watch?v=UADi4NXqa9g",
+      "data": "24/11/2026",
+      "riassunto": "È stato presentato GLM-5.4, un nuovo modello linguistico da 750 miliardi di parametri che usa una tecnica super innovativa chiamata \"Loop Transformer\". In pratica, il modello riutilizza i pesi dei suoi strati, aumentando la sua profondità effettiva senza diventare più pesante. Significa modelli più potenti con meno risorse, una vera chicca per chi ama l'efficienza."
+    },
+    {
+      "titolo": "Inkling 2 Mini: Il miglior modello open weight del momento, basato sui Looped Transformer",
+      "fonte": "YouTube @simone_rizzo98",
+      "link": "https://www.youtube.com/shorts/rFJ43ZX_QE4",
+      "data": "24/11/2026",
+      "riassunto": "Stando alle ultime novità, Inkling 2 Mini è stato proclamato il modello open weight più performante, superando anche Qwen 3.8. Anche questo modello sfrutta l'architettura dei \"Looped Transformer\" (come il GLM-5.4 di cui sopra), confermando che questa tecnologia è la nuova frontiera per creare LLM potenti ma accessibili e con pesi contenuti."
+    },
+    {
+      "titolo": "L'AI ha davvero risolto l'Ipotesi di Riemann? Un matematico con Claude dichiara la soluzione di uno dei più grandi misteri della matematica",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=D6X6ucMf4jE",
+      "data": "24/11/2026",
+      "riassunto": "Notizia bomba dal mondo della matematica! Un matematico di Anthropic, Levent Alpöge, sostiene di aver dimostrato l'Ipotesi di Riemann, un mistero irrisolto da 167 anni, grazie all'aiuto di Claude, un modello di AI. È un esempio incredibile di come l'AI stia rivoluzionando anche la ricerca scientifica più complessa, accelerando scoperte che prima richiedevano secoli."
+    },
+    {
+      "titolo": "Come usare Grok Bot, lo strumento di SpaceX AI per creare agenti AI (12 trucchi ed esempi pratici)",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/watch?v=2XNu22sv1MU",
+      "data": "24/11/2026",
+      "riassunto": "Antonio Guadagno ci mostra Grok Bot di SpaceX AI, un tool potentissimo per creare agenti AI personalizzati. Il video è pieno di esempi pratici e 12 trucchi per collegarlo alle app che usi, insegnargli compiti specifici e impostare routine automatiche, trasformando radicalmente il tuo modo di lavorare e gestire le attività quotidiane."
+    },
+    {
+      "titolo": "Trasforma le procedure aziendali con Claude: da una conversazione al diagramma di flusso",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/shorts/Va5yIGsBEw0",
+      "data": "23/11/2026",
+      "riassunto": "Questo short spiega come usare Claude per ottimizzare i processi aziendali. Basta descrivere a Claude come funziona un flusso di lavoro (dalla telefonata del cliente alla fattura) e lui lo trasforma in un diagramma di procedura chiaro. È un tool fantastico per identificare punti deboli e migliorare l'efficienza, ideale anche per formare nuovi collaboratori."
+    },
+    {
+      "titolo": "Claude trasforma gli appunti di riunione in una lavagna interattiva e organizzata",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/shorts/6OXdl2JiiaQ",
+      "data": "21/11/2026",
+      "riassunto": "Immagina di fare una foto ai tuoi appunti disordinati di una riunione e vederli trasformati da Claude in una lavagna digitale organizzata: chi fa cosa, le scadenze e le priorità. Un trucco semplicissimo per aumentare la produttività e la chiarezza post-riunione, rendendo gli appunti subito azionabili."
+    },
+    {
+      "titolo": "OpenAI e Cisco presentano Shirudo per la sicurezza AI",
+      "fonte": "OpenAI Blog",
+      "link": "https://openai.com/index/introducing-shirudo/",
+      "data": "23/11/2026",
+      "riassunto": "OpenAI e Cisco hanno unito le forze per lanciare Shirudo, una nuova soluzione per la sicurezza nell'ambito dell'AI. Questo tool mira a proteggere i sistemi di intelligenza artificiale da minacce e vulnerabilità, garantendo che l'uso dell'AI sia più sicuro e affidabile per aziende e utenti."
+    },
+    {
+      "titolo": "Le 10 abitudini AI di Andrej Karpathy (ex capo AI di Tesla): come usa davvero l'AI un cofondatore di OpenAI",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=qPBhWyy8u7o",
+      "data": "22/11/2026",
+      "riassunto": "Andrej Karpathy, una figura di spicco nel mondo dell'AI e cofondatore di OpenAI, ha condiviso le sue 10 abitudini per usare l'AI in modo super efficace. Non serve saper programmare, sono consigli pratici per tutti, come usare l'AI per spiegare concetti complessi o come scegliere il modello giusto. Un'ottima risorsa per migliorare le tue skill digitali."
+    },
+    {
+      "titolo": "Il modo più semplice per usare l'AI in locale sul computer",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/Y2bUfoE1Kws",
+      "data": "21/11/2026",
+      "riassunto": "Antonio Guadagno suggerisce un metodo facile per eseguire modelli di intelligenza artificiale direttamente sul tuo computer, senza dover dipendere da servizi cloud. Questo è un consiglio prezioso per chi vuole sperimentare con l'AI in modo privato, senza costi aggiuntivi e con la possibilità di ottimizzare le prestazioni per le proprie esigenze."
+    }
+  ]
+}

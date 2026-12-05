@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-05",
+  "notizie": [
+    {
+      "titolo": "OpenAI lancia i Dots in Europa: agenti autonomi senza VPN",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/DX1V64e-85c",
+      "data": "03/12/2026",
+      "riassunto": "OpenAI ha reso disponibili in Europa per gli utenti ChatGPT Plus i \"Dots\", agenti autonomi accessibili senza bisogno di VPN. A differenza dei normali chatbot, possono lavorare in autonomia navigando sul web, cercando informazioni su siti come Amazon e portando a termine attività pratiche per nostro conto tra una conversazione e l'altra."
+    },
+    {
+      "titolo": "Anthropic aggiorna i Progetti di Claude per organizzare meglio il lavoro",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/-Xcy3ic8qLg",
+      "data": "04/12/2026",
+      "riassunto": "Anthropic ha introdotto importanti novità per la funzione \"Progetti\" di Claude, migliorando la gestione del contesto e l'organizzazione delle informazioni. Questi aggiornamenti offrono spazi di lavoro sempre più personalizzati e utili per chi usa l'intelligenza artificiale quotidianamente per boostare la produttività."
+    },
+    {
+      "titolo": "Claude permette di installare direttamente sul PC le app create in chat",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/watch?v=aRoKBPzVtbg",
+      "data": "04/12/2026",
+      "riassunto": "Ora Claude consente di trasformare le applicazioni progettate in chat in veri e propri software installabili su Windows e Mac, completi di icona, notifiche e salvataggio locale dei dati. Senza scrivere codice, puoi generare strumenti su misura come gestionali per scadenze, ore di lavoro o fatture."
+    },
+    {
+      "titolo": "Trasforma un listino Excel in un catalogo interattivo con ChatGPT Sites",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/shorts/PxTwuV41rAc",
+      "data": "29/11/2026",
+      "riassunto": "Grazie a ChatGPT Sites (per utenti Plus), puoi prendere un banale file Excel con i tuoi prodotti e trasformarlo istantaneamente in un catalogo web navigabile da smartphone. Include schede prodotto, funzione di ricerca e un pulsante integrato per richiedere informazioni o preventivi direttamente su WhatsApp."
+    },
+    {
+      "titolo": "13 trucchi pratici con l'IA per semplificare la vita di tutti i giorni nel 2027",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=BFoJavNhnVA",
+      "data": "03/12/2026",
+      "riassunto": "Una panoramica di 13 prompt e trucchi concreti da usare con ChatGPT, Gemini e Claude per risolvere problemi quotidiani in Italia. Dalla lettura intelligente delle bollette e lo smascheramento di finti sconti fino alla difesa dalle truffe con voci clonate e alla gestione dei rimborsi aerei."
+    },
+    {
+      "titolo": "I 25 superpoteri nascosti di Claude che il 99% delle persone non sfrutta",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=MpREmD9NIH8",
+      "data": "30/11/2026",
+      "riassunto": "Un viaggio tra 25 utilizzi avanzati ma accessibili di Claude, Claude Code e Claude in Chrome pensati per chi non sa programmare. Vengono mostrati modi pratici per ottimizzare attività professionali, scovare opportunità di mercato e risolvere grane burocratiche o tecniche complesse."
+    },
+    {
+      "titolo": "Ho fatto fare day trading a Claude con 10.000 euro per una settimana",
+      "fonte": "YouTube @gcastagna",
+      "link": "https://www.youtube.com/watch?v=5zJIWf5EzPI",
+      "data": "04/12/2026",
+      "riassunto": "Un esperimento pratico in cui un creatore ha utilizzato Claude Code per costruire e gestire un desk di trading simulato, supervisionando e approvando manualmente ogni singolo ordine effettuato dall'intelligenza artificiale per una settimana intera."
+    },
+    {
+      "titolo": "Configurare un cloud personale casalingo su NAS usando Claude Code",
+      "fonte": "YouTube @gcastagna",
+      "link": "https://www.youtube.com/watch?v=RIWp1w5dvPE",
+      "data": "01/12/2026",
+      "riassunto": "Una guida pratica per creare un cloud privato in casa sfruttando un NAS UGREEN e facendosi guidare passo dopo passo da Claude Code via terminale. L'obiettivo è riprendere il controllo dei propri dati personali e sostituire servizi commerciali come Google Foto, Netflix e Spotify."
+    },
+    {
+      "titolo": "AWS re:Invent 2026: annunciati nuovi chip e partnership con OpenAI e Anthropic",
+      "fonte": "HDBlog",
+      "link": "https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
+      "data": "03/12/2026",
+      "riassunto": "Durante l'evento AWS re:Invent 2026 Amazon ha svelato importanti novità infrastrutturali per il mondo dell'intelligenza artificiale, introducendo nuovi chip proprietari, modelli AI avanzati e l'ampliamento delle collaborazioni strategiche con i giganti OpenAI e Anthropic."
+    },
+    {
+      "titolo": "Automazioni e crescita su Instagram gestite con Claude Code",
+      "fonte": "YouTube @giovannibeggiato",
+      "link": "https://www.youtube.com/watch?v=kUHo9zynsWQ",
+      "data": "01/12/2026",
+      "riassunto": "Un caso studio pratico in cui viene mostrato come impostare un sistema di automazioni e l'uso di Claude Code per far crescere rapidamente un profilo Instagram da zero, ottimizzando la creazione e la pubblicazione di contenuti video virali in pochi giorni."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-10",
+  "notizie": [
+    {
+      "titolo": "AWS re:Invent 2026: nuovi chip, modelli AI e partnership con OpenAI e Anthropic",
+      "fonte": "HDBlog",
+      "link": "https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
+      "data": "03/12/2026",
+      "riassunto": "Durante l'evento AWS re:Invent 2026, Amazon ha svelato importanti novità per il cloud e l'intelligenza artificiale. Tra gli annunci spiccano l'arrivo di nuovi chip proprietari ottimizzati per il calcolo AI e l'ampliamento delle partnership strategiche con i giganti del settore OpenAI e Anthropic, offrendo così strumenti ancora più potenti agli sviluppatori."
+    },
+    {
+      "titolo": "Anthropic rinnova radicalmente i Progetti di Claude",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/-Xcy3ic8qLg",
+      "data": "04/12/2026",
+      "riassunto": "Anthropic ha introdotto un aggiornamento importante per i \"Progetti\" di Claude, lo strumento pensato per organizzare informazioni e gestire il contesto lavorativo. Questa novità migliora la personalizzazione degli spazi di lavoro virtuali, rendendo molto più efficiente l'interazione quotidiana con l'intelligenza artificiale per professionisti e aziende."
+    },
+    {
+      "titolo": "I 5 livelli per costruire e lavorare con Claude Code",
+      "fonte": "YouTube @giovannibeggiato",
+      "link": "https://www.youtube.com/watch?v=u003dtkNd38",
+      "data": "09/12/2026",
+      "riassunto": "Un'analisi approfondita dei cinque livelli di adozione dell'intelligenza artificiale, partendo dalla semplice chat fino ad arrivare a Claude Code, agenti cloud e sistemi multiagente. Vengono mostrati esempi pratici di attività delegabili all'AI, come l'analisi di estratti conto o la gestione dei preventivi, per capire come sfruttare al massimo gli strumenti di sviluppo attuali."
+    },
+    {
+      "titolo": "Come far crescere un profilo Instagram con Claude Code e le automazioni",
+      "fonte": "YouTube @giovannibeggiato",
+      "link": "https://www.youtube.com/watch?v=kUHo9zynsWQ",
+      "data": "01/12/2026",
+      "riassunto": "Un caso studio pratico che mostra come sia possibile utilizzare Claude Code e i flussi di automazione per gestire e far crescere un account social da zero. Il video svela il metodo e i flussi di lavoro automatizzati impiegati per la creazione e la pubblicazione di contenuti reel in modo rapido e scalabile."
+    },
+    {
+      "titolo": "13 trucchi pratici con l'intelligenza artificiale per il 2027",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=BFoJavNhnVA",
+      "data": "03/12/2026",
+      "riassunto": "Una panoramica di tredici prompt e trucchi concreti da applicare nella vita di tutti i giorni utilizzando ChatGPT, Gemini e Claude. Dalla lettura intelligente delle bollette alla difesa contro i finti sconti e le truffe vocali, fino alla gestione dei rimborsi di viaggio e dei compiti ripetitivi al PC, pensati per chi non ha competenze tecniche."
+    },
+    {
+      "titolo": "Eseguire intelligenza artificiale gratis e offline direttamente in tasca",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=UVZizvJtB1A",
+      "data": "07/12/2026",
+      "riassunto": "Una guida per scoprire come far girare modelli di intelligenza artificiale direttamente sul proprio smartphone o su piccoli dispositivi in modalità offline, senza connessione a internet né abbonamenti. Viene analizzata l'evoluzione dei modelli in locale, da smartphone e Raspberry Pi fino ai chip dedicati, per capire quale soluzione fa al caso tuo."
+    },
+    {
+      "fonte": "YouTube @lorenzodelia125",
+      "titolo": "Creare CLI per collegare un agente AI a qualsiasi piattaforma senza API",
+      "link": "https://www.youtube.com/watch?v=sUghBRZlJUo",
+      "data": "21/05/2026",
+      "riassunto": "Spesso è difficile far interagire l'intelligenza artificiale con software privi di connettori o API pubbliche. Viene presentato Printing Press, uno strumento utile per creare interfacce a riga di comando (CLI) che permettono di collegare un agente AI a qualsiasi piattaforma, riducendo il consumo di token rispetto ad altre soluzioni come MCP o Computer Use."
+    },
+    {
+      "fonte": "YouTube @lorenzodelia125",
+      "titolo": "Claude for Small Business: il plugin per portare l'AI in azienda in pochi click",
+      "link": "https://www.youtube.com/shorts/y9id7hsU2OU",
+      "data": "19/05/2026",
+      "riassunto": "Anthropic ha lanciato un pacchetto di connettori e workflow agentici specific per le piccole e medie imprese, integrato direttamente in Claude Cowork. Include decine di skill e connettori pronti all'uso per collegare rapidamente strumenti quotidiani come Gmail, Google Drive e Microsoft 365."
+    },
+    {
+      "titolo": "Costruire un'app di controllo ore e commesse con Claude",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/shorts/0PDgyiZOoqA",
+      "data": "08/12/2026",
+      "riassunto": "Un tutorial rapido che mostra come sfruttare Claude per costruire un'applicazione su misura in grado di confrontare le ore effettivamente lavorate dai tecnici con i preventivi iniziali. Un modo pratico per capire subito su quali progetti aziendali si sta guadagnando e dove invece si registrano perdite."
+    },
+    {
+      "titolo": "Creare un gestionale per fatture non pagate con l'aiuto di Claude",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/shorts/eH2KMK3JqIY",
+      "data": "06/12/2026",
+      "riassunto": "Come farsi programmare da Claude un piccolo software personalizzato capace di analizzare le fatture emesse, calcolare i crediti da incassare e ordinare automaticamente i clienti da contattare per primi. Una soluzione semplice per ottimizzare la gestione finanziaria della propria attività senza scrivere codice a mano."
+    }
+  ]
+}

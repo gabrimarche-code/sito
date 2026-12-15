@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-15",
+  "notizie": [
+    {
+      "titolo": "OpenAI lancia Skydive: il nuovo sistema di Computer Use con interfaccia vocale",
+      "fonte": "YouTube @RaffaeleGaito / OpenAI Blog",
+      "link": "https://www.youtube.com/watch?v=tHlumZlFPWM",
+      "data": "15/12/2026",
+      "riassunto": "OpenAI ha annunciato a sorpresa \"Skydive\", una nuova tecnologia basata sul concetto di computer use che permette di interagire con il proprio computer usando direttamente la voce. L'interfaccia è pensata per essere incredibilmente veloce e posiziona persino disegni o overlay di testo sullo schermo per mostrarti in tempo reale cosa sta facendo l'IA al posto tuo."
+    },
+    {
+      "titolo": "Arriva GPT-6.3 Astra: tutte le novità dell'ultimo modello di OpenAI",
+      "fonte": "YouTube @simone_rizzo98 / OpenAI Blog",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "data": "11/12/2026",
+      "riassunto": "OpenAI ha rilasciato GPT-6.3 Astra, il nuovo importante aggiornamento della sua famiglia di modelli di linguaggio. Il sistema introduce capacità avanzate di ragionamento e integrazione spinta, confermandosi come uno dei punti di riferimento più evoluti nel panorama dell'intelligenza artificiale generativa per utenti e professionisti."
+    },
+    {
+      "titolo": "Come funzionano i \"ChatGPT Dots\", gli agenti AI sempre attivi nel cloud",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=xsjStTMa3zk",
+      "data": "10/12/2026",
+      "riassunto": "I \"Dots\" di ChatGPT portano sul mercato gli agenti AI sempre accesi: assistenti personali dotati di uno spazio di lavoro cloud dedicato che continuano a lavorare sui tuoi progetti anche quando chiudi il computer. Collegati a posta, calendario e file, permettono di delegare interi obiettivi aziendali o personali invece di limitarsi a una semplice chat."
+    },
+    {
+      "titolo": "Anthropic spiega le Claude Skills: un assistente che impara come uno smartphone",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=pwy8xzJp5WA",
+      "data": "13/12/2026",
+      "riassunto": "Invece di creare un agente AI diverso per ogni compito, Anthropic punta sulle \"Claude Skills\", cartelle basate su file SKILL.md che permettono all'assistente di apprendere nuove competenze specifiche. In questo modo puoi insegnare a Claude a redigere preventivi o report esattamente come desideri, senza dover rispiegare ogni volta le regole del gioco."
+    },
+    {
+      "titolo": "Perplexity raccoglie nuovi fondi e vola a una valutazione di 35 miliardi con Nvidia",
+      "fonte": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35b-valuation-with-participation-from-nvidia/",
+      "data": "14/12/2026",
+      "riassunto": "La nota piattaforma di ricerca basata su intelligenza artificiale Perplexity ha chiuso un nuovo e importante round di finanziamento che la porta a una valutazione di mercato di ben 35 miliardi di dollari, registrando anche la partecipazione strategica del colosso dei chip Nvidia."
+    },
+    {
+      "titolo": "Google rilascia il nuovo Gemini Agent all'interno dell'app ufficiale",
+      "fonte": "Ars Technica AI",
+      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "data": "14/12/2026",
+      "riassunto": "Google ha iniziato il rilascio pubblico del nuovo Gemini Agent, un assistente evoluto che vive all'interno di una singola chat continua sincronizzata tra dispositivi mobili, web, macOS e Windows, rendendo l'esperienza d'uso dell'ecosistema Gemini molto più fluida e autonoma."
+    },
+    {
+      "titolo": "Meta Muse, ChatGPT Dots e Grok Bot a confronto: cosa cambia per la privacy",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/watch?v=Bg5zrHa17qk",
+      "data": "11/12/2026",
+      "riassunto": "L'arrivo di assistenti intelligenti come Meta Muse, ChatGPT Dots e Grok Bot impone una riflessione attenta sulla gestione dei dati personali. Nel caso di Meta Muse, ad esempio, collegando l'account si rischia di condividere automaticamente i dati di Facebook, Instagram e Threads per l'addestramento dell'IA, rendendo indispensabile un controllo immediato delle impostazioni sulla privacy."
+    },
+    {
+      "titolo": "AWS re:Invent 2026: Amazon espande le partnership con OpenAI e Anthropic",
+      "fonte": "HDBlog",
+      "link": "https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
+      "data": "03/12/2026",
+      "riassunto": "Durante la conferenza annuale re:Invent, Amazon Web Services ha svelato una serie di novità cruciali tra cui nuovi chip proprietari, modelli di intelligenza artificiale aggiornati e accordi di partnership sempre più stretti con i principali player del settore come OpenAI e Anthropic."
+    },
+    {
+      "titolo": "Meta Muse e i nuovi assistenti AI conversazionali: panoramica e costi",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/watch?v=P0gg-Tr0TvA",
+      "data": "10/12/2026",
+      "riassunto": "Una panoramica completa sui nuovi assistenti proattivi che ti scrivono per primi – da Meta Muse a ChatGPT Dots, passando per Grok Bot e Claude Duet. Il video analizza nel dettaglio cosa fanno realmente, le differenze di prezzo dei vari abbonamenti e come impostarli al meglio per sfruttarli nella propria operatività quotidiana."
+    }
+  ]
+}

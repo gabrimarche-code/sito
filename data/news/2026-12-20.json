@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-20",
+  "notizie": [
+    {
+      "titolo": "ChatGPT Skydive: il nuovo assistente OpenAI che controlla il computer al posto tuo",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=auYCQcc2Dmo",
+      "data": "20/12/2026",
+      "riassunto": "OpenAI ha rilasciato Skydive, una nuova funzione in cui l'intelligenza artificiale guarda il tuo schermo, muove il mouse e apre i programmi al posto tuo in base a quello che dici o scrivi. È pensato per essere estremamente rapido e reattivo, permettendo di usare anche software complessi mai aperti prima come Photoshop o Illustrator semplicemente facendosi guidare o automatizzando i clic."
+    },
+    {
+      "titolo": "Meta Muse: esplode in Europa il nuovo assistente AI gratuito integrato anche su WhatsApp",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/watch?v=2JiSMNYPESc",
+      "data": "17/12/2026",
+      "riassunto": "È sbarcato anche in Italia Meta Muse, il nuovo agente AI gratuito che in pochissimi giorni ha scalato le classifiche degli store digitali europei. Si usa facilmente anche tramite le app di messaggistica e non si limita a rispondere a semplici domande, ma aiuta a svolgere attività pratiche quotidiane come organizzare viaggi, risparmiare su bollette e acquisti o gestire la posta."
+    },
+    {
+      "titolo": "AWS re:Invent 2026: tra nuovi chip, modelli AI e partnership con OpenAI e Anthropic",
+      "fonte": "HDBlog",
+      "link": "https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
+      "data": "03/12/2026",
+      "riassunto": "Durante l'evento annuale AWS, Amazon ha svelato un pacchetto di importanti novità focalizzate sul mondo enterprise. Tra i protagonisti figurano nuovi chip proprietari ottimizzati per i carichi di lavoro pesanti dell'intelligenza artificiale e collaborazioni strategiche allargate con colossi del settore come OpenAI e Anthropic."
+    },
+    {
+      "titolo": "OpenAI Skydive ha già un'alternativa open source: ecco FreeFall",
+      "fonte": "YouTube @simone_rizzo98",
+      "link": "https://www.youtube.com/shorts/wSGDV7v0CbM",
+      "data": "19/12/2026",
+      "riassunto": "Sulla scia del lancio delle funzioni di controllo del computer da parte di OpenAI, la community open source ha risposto immediatamente presentando FreeFall. Si tratta di un'alternativa libera e aperta che permette di sperimentare tecnologie simili sul proprio computer senza dipendere interamente dai servizi proprietari in cloud."
+    },
+    {
+      "titolo": "Inkling 2 Mini: l'intelligenza artificiale locale sfida i giganti del cloud su costi e privacy",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/ugQuUazhNbI",
+      "data": "19/12/2026",
+      "riassunto": "Un'analisi pratica mostra le potenzialità dei modelli di intelligenza artificiale che girano interamente in locale sul proprio computer rispetto alle soluzioni cloud come Claude o ChatGPT. Testando strumenti come Inkling 2 Mini su Hugging Face, si valutano i requisiti di memoria hardware necessari per avere prestazioni elevate ed una privacy dei dati assolutamente totale."
+    },
+    {
+      "titolo": "Come portare l'AI in una grande azienda: l'esperienza concreta di Gobid",
+      "fonte": "YouTube @giovannibeggiato",
+      "link": "https://www.youtube.com/watch?v=0W6vB000JS4",
+      "data": "17/12/2026",
+      "riassunto": "Un caso di studio pratico mostra come mappare i flussi di lavoro di un'azienda strutturata per capire dove inserire l'intelligenza artificiale e creare un vero e proprio \"cervello aziendale\". Attraverso l'analisi di una realtà da decine di dipendenti, si vede come automatizzare i processi interni portando valore reale e concreto al business."
+    },
+    {
+      "titolo": "OpenAI lancia Skydive: ChatGPT automatizza il tuo Mac a una velocità record",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/shorts/qItVrlKIeSk",
+      "data": "16/12/2026",
+      "riassunto": "Con la nuova funzione Skydive, ChatGPT compie un salto in avanti notevole nell'interazione con i sistemi operativi desktop. L'agente è in grado di compiere azioni sul Mac a una velocità impressionante, superando ampiamente i limiti dei vecchi sistemi di automazione basati su comandi testuali."
+    },
+    {
+      "titolo": "Meta Muse: cosa può fare per te e come impostarlo al meglio senza rischi",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/watch?v=odgdeT-g9yM",
+      "data": "17/12/2026",
+      "riassunto": "Una guida pratica per orientarsi nell'uso quotidiano di Meta Muse, l'assistente IA disponibile gratuitamente su web e tramite app mobile. Vengono testate sul campo le funzionalità reali per la gestione di mail, viaggi e acquisti, evidenziando sia i grandi vantaggi pratici che le impostazioni di controllo da sistemare subito per evitare brutte sorprese."
+    },
+    {
+      "titolo": "Anthropic lancia Claude for Small Business: connettori e workflow per le PMI",
+      "fonte": "YouTube @lorenzodelia125",
+      "link": "https://www.youtube.com/shorts/y9id7hsU2OU",
+      "data": "19/05/2026",
+      "riassunto": "Anthropic ha introdotto un pacchetto dedicato alle piccole e medie imprese per integrare facilmente Claude nei flussi di lavoro aziendali. La soluzione include decine di skill e connettori pronti all'uso per collegare in pochi clic strumenti di uso comune come Gmail, Google Drive e Microsoft 365."
+    }
+  ]
+}

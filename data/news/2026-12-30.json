@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-30",
+  "notizie": [
+    {
+      "titolo": "AWS re:Invent 2026: nuove partnership e chip per l'AI",
+      "fonte": "HDBlog",
+      "link": "https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
+      "data": "03/12/2026",
+      "riassunto": "Durante l'evento AWS re:Invent, Amazon ha annunciato importanti novità per il cloud e l'intelligenza artificiale. Tra queste spiccano nuovi chip proprietari ottimizzati per il machine learning e partnership strategiche ampliate con colossi come OpenAI e Anthropic, offrendo nuove opzioni infrastrutturali per gli sviluppatori."
+    },
+    {
+      "titolo": "Creare immagini e video professionali con Higgsfield e Claude",
+      "fonte": "YouTube @aclasio",
+      "link": "https://www.youtube.com/watch?v=X6V-nMa8U7c",
+      "data": "30/12/2026",
+      "riassunto": "Un tutorial pratico che mostra come collegare lo strumento di generazione video e immagini Higgsfield direttamente alla chat di Claude. L'integrazione permette di scrivere prompt strutturati e brief mirati per creare asset grafici complessi e animati, velocizzando il lavoro creativo senza sacrificare il controllo umano sul risultato."
+    },
+    {
+      "titolo": "Come cancellare le proprie tracce dal web usando ChatGPT",
+      "fonte": "YouTube @gabrysolution",
+      "link": "https://www.youtube.com/shorts/VtXJt175K4g",
+      "data": "30/12/2026",
+      "riassunto": "Un video breve che spiega come sfruttare la modalità Work di ChatGPT e una sequenza di quattro prompt mirati per individuare i data broker che espongono i dati personali online. La guida mostra come generare richieste di rimozione personalizzate e automatizzare il monitoraggio della propria privacy sul web."
+    },
+    {
+      "titolo": "Scoprire cosa sa Claude su di te e ottimizzare l'account",
+      "fonte": "YouTube @VantaggioArtificiale",
+      "link": "https://www.youtube.com/watch?v=8BwmZdRtGKc",
+      "data": "29/12/2026",
+      "riassunto": "Un approfondimento utile per chi usa Claude quotidianamente, incentrato su quattro prompt specifici per scoprire quali informazioni il modello ha memorizzato sul nostro conto. Il video spiega come ripulire e configurare al meglio memoria, istruzioni personalizzate e progetti per rendere l'assistente molto più efficiente."
+    },
+    {
+      "titolo": "AI in locale vs Cloud: perché valutare i modelli open weights nel 2027",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/watch?v=Nkc_BK2S5cM",
+      "data": "29/12/2026",
+      "riassunto": "Un'analisi approfondita sui motivi per cui vale la pena utilizzare l'intelligenza artificiale in locale sui propri dispositivi. Grazie a modelli open weights avanzati e a tecniche come la Mixture of Experts, oggi è possibile far girare in locale strumenti molto potenti, riducendo la dipendenza esclusiva dai servizi in cloud."
+    },
+    {
+      "titolo": "Come trasformare gli agenti AI in strumenti capaci di auto-migliorarsi",
+      "fonte": "YouTube @AntonioGuadagnoAI",
+      "link": "https://www.youtube.com/watch?v=H935oQjre0M",
+      "data": "27/12/2026",
+      "riassunto": "Un video che esplora le tecniche avanzate basate sui corsi di Stanford per rendere gli agenti AI capaci di auto-migliorarsi. Invece di intervenire con il costoso fine-tuning dei modelli, la strategia punta a lavorare sull'\"harness\", cioè su skill, memoria e istruzioni che circondano l'intelligenza artificiale."
+    },
+    {
+      "titolo": "Ho provato Muse, l'assistente AI gratuito di Meta",
+      "fonte": "YouTube @gcastagna",
+      "link": "https://www.youtube.com/watch?v=qQifwzCuHSw",
+      "data": "27/12/2026",
+      "riassunto": "Una recensione pratica dedicata a Muse, il nuovo assistente basato su intelligenza artificiale lanciato da Meta. Il creatore condivide le sue impressioni iniziali di scetticismo e le funzionalità inaspettate emerse durante i test di questo nuovo tool gratuito."
+    },
+    {
+      "titolo": "Come mappare un'azienda e creare una Company Brain con l'AI",
+      "fonte": "YouTube @giovannibeggiato",
+      "link": "https://www.youtube.com/watch?v=0W6vB000JS4",
+      "data": "17/12/2026",
+      "riassunto": "Un caso studio pratico girato all'interno di un'azienda reale per mostrare come mappare i flussi di lavoro interni e capire dove inserire l'automazione. Il video illustra la creazione di una \"Company Brain\" centralizzata per gestire i processi aziendali sfruttando gli strumenti di intelligenza artificiale più moderni."
+    },
+    {
+      "titolo": "Stampare e connettere qualsiasi piattaforma con un agente AI tramite Printing Press",
+      "fonte": "YouTube @lorenzodelia125",
+      "link": "https://www.youtube.com/watch?v=sUghBRZlJUo",
+      "data": "21/05/2026",
+      "riassunto": "Un tutorial su Printing Press, uno strumento utile per far interagire i chatbot e gli agenti AI con piattaforme software che non dispongono di API pubbliche o connettori nativi. Il video mostra come creare CLI personalizzate per automatizzare i flussi di lavoro riducendo al minimo il consumo di token."
+    },
+    {
+      "titolo": "OpenAI presenta i nuovi aggiornamenti di ChatGPT per i servizi finanziari",
+      "fonte": "OpenAI Blog",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "data": "22/12/2026",
+      "riassunto": "OpenAI ha annunciato l'arrivo di nuove soluzioni dedicate al settore finanziario basate sul modello GPT-6.3 Astra. L'aggiornamento introduce strumenti pensati per offrire analisi di dati complessi più approfondite e sicure, mirate a soddisfare le esigenze specifiche delle aziende bancarie e finanziarie."
+    }
+  ]
+}
